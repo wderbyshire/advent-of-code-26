@@ -1,6 +1,6 @@
 input_list = []
 
-with open("part a input.txt", "r") as f:
+with open("day 1 input.txt", "r") as f:
     for line in f:
         input_list.append(int(line.strip()))
     f.close()
